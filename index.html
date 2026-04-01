@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Universal Metal Weight Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator-card">
+        <h2>Metal Weight Calculator</h2>
+        
+        <label>Measurement Unit</label>
+        <select id="unitType" onchange="updateLabels()">
+            <option value="inches">Inches (lbs)</option>
+            <option value="mm">Millimeters (kg)</option>
+        </select>
+
+        <label>Metal Type</label>
+        <select id="metalType">
+            <option value="steel">Steel (Mild)</option>
+            <option value="aluminum">Aluminum</option>
+            <option value="stainless">Stainless Steel</option>
+            <option value="copper">Copper</option>
+        </select>
+
+        <label>Length (<span class="unit-label">inches</span>)</label>
+        <input type="number" id="length" placeholder="0.00">
+
+        <label>Width (<span class="unit-label">inches</span>)</label>
+        <input type="number" id="width" placeholder="0.00">
+
+        <label>Height/Thickness (<span class="unit-label">inches</span>)</label>
+        <input type="number" id="height" placeholder="0.00">
+
+        <button onclick="calculateWeight()">Calculate Weight</button>
+
+        <div class="result-area">
+            Weight: <span id="result">0.00</span> <span id="weight-unit">lbs</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
